@@ -1,0 +1,402 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex"><title>Draft: Leakage in Nature-Based Carbon Projects | Dendro Analytics</title><meta name="description" content="Unlisted internal technical review of leakage accounting across nature-based carbon project types."><style>:root{--bg:#070807;--surface:#0d110d;--ink:#eeeae0;--sub:#b8bcb2;--accent:#a9b88a;--line:#30372f;--font-serif:Baskerville,"Iowan Old Style",Palatino,Georgia,serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Helvetica Neue",Arial,sans-serif;font-weight:300}a{color:var(--accent)}.shell{max-width:1240px;margin:auto;padding:0 36px}.header{border-bottom:1px solid var(--line);background:#050605}.mast{display:flex;align-items:center;gap:24px;padding-top:23px;padding-bottom:24px}.mark{font:normal 58px/.9 var(--font-serif);letter-spacing:-.07em;color:var(--ink);text-decoration:none}.mark span{color:var(--accent)}.brand{font:normal 20px var(--font-serif);letter-spacing:.18em;text-transform:uppercase}.back{margin-left:auto;text-decoration:none;font-size:11px;letter-spacing:.14em;text-transform:uppercase}.hero{padding:66px 0 36px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--accent);font-size:11px;letter-spacing:.19em;text-transform:uppercase;font-weight:500}.hero h1{font:normal clamp(42px,5.7vw,78px)/1.07 var(--font-serif);letter-spacing:-.028em;margin:15px 0 18px;max-width:950px}.intro{max-width:860px;color:#d0d2c9;font-size:18px}.draft{border-left:2px solid var(--accent);margin:28px 0 0;padding:12px 18px;background:#0e130f;color:#c6cabc;font-size:13px}.tabs{position:sticky;top:0;z-index:10;background:rgba(7,8,7,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(9px)}.tabbar{display:flex;overflow:auto;gap:6px;padding-top:10px;padding-bottom:10px;scrollbar-width:thin}.tab{color:#b5b8ae;background:transparent;border:1px solid transparent;padding:12px 19px;border-radius:5px;font:500 11px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;cursor:pointer}.tab:hover{color:var(--accent);border-color:var(--line)}.tab[aria-selected=true]{background:#182018;border-color:#54664b;color:#dce8cb}.panel{display:none;padding:46px 0 90px}.panel.active{display:block}.panel-head{padding:0 0 30px;border-bottom:1px solid var(--line);margin-bottom:30px}.panel-head h2{font:normal 48px/1.13 var(--font-serif);margin:9px 0}.panel-head p{color:var(--sub);margin:0}.content{max-width:1080px}.content p{color:#d1d2c9;margin:12px 0 19px}.content h3{font:normal 28px/1.22 var(--font-serif);margin:44px 0 16px;color:#f2f0e8}.content h4{font-size:13px;text-transform:uppercase;letter-spacing:.11em;color:var(--accent)}.content .bullet{padding-left:18px;position:relative}.content .bullet::before{content:"•";position:absolute;left:0;color:var(--accent)}.table-caption{font-weight:500!important;color:var(--accent)!important;margin:28px 0 9px!important;font-size:13px!important}.table-scroll{max-width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:7px;background:#101510;margin-bottom:33px}.table-pre{white-space:pre;font:12px/1.85 ui-monospace,Menlo,Consolas,monospace;padding:18px;margin:0;color:#e2e7dd;min-width:max-content}.case-card{margin:25px 0 38px;border:1px solid #445341;border-radius:9px;background:linear-gradient(120deg,#121a12,#0b0f0b);padding:23px 26px}.case-card small{display:block;color:var(--accent);letter-spacing:.16em;text-transform:uppercase;font-size:10px}.case-card strong{display:block;font:normal 26px/1.3 var(--font-serif);margin:7px 0}.case-card p{margin:4px 0 12px;font-size:14px;color:var(--sub)}.case-card a{font-size:12px}.footer{border-top:1px solid var(--line);padding:27px 0;color:#8e9389;font-size:12px}.source-ref{text-decoration:none}.content p:has(+.table-scroll){margin-bottom:10px}@media(max-width:700px){.shell{padding:0 20px}.mast{gap:13px}.mark{font-size:44px}.brand{font-size:14px;letter-spacing:.1em}.back{font-size:9px}.hero{padding:42px 0 24px}.panel{padding:29px 0 70px}.panel-head h2{font-size:36px}.tab{padding:10px 12px}.table-pre{font-size:11px}}</style></head><body><header class="header"><div class="shell mast"><a class="mark" href="/index.html" aria-label="Dendro Analytics home">D<span>/</span>A</a><div class="brand">Dendro Analytics</div><a class="back" href="/index.html">Main website</a></div></header><section class="hero"><div class="shell"><div class="eyebrow">Research / Unlisted working draft · 01 December 2026</div><h1>Leakage in Nature-Based Carbon Projects</h1><p class="intro">A comparative technical reference for project developers, investors, and carbon-credit buyers: accounting methods, evidence requirements, monitoring, uncertainty, and ecological effects across five nature-based project types.</p><div class="draft"><strong>Review draft v0.3.</strong> Not approved for publication or certification use. Some methodology-specific provisions remain pending primary-source verification. This page is unlisted but publicly accessible to anyone with its direct address.</div></div></section><nav class="tabs" aria-label="Technical reference project types"><div class="shell tabbar" role="tablist"><button class="tab" role="tab" id="tab-overview" data-tab="overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button><button class="tab" role="tab" id="tab-arr" data-tab="arr" aria-controls="panel-arr" aria-selected="false" tabindex="-1">ARR</button><button class="tab" role="tab" id="tab-mangroves" data-tab="mangroves" aria-controls="panel-mangroves" aria-selected="false" tabindex="-1">Mangroves</button><button class="tab" role="tab" id="tab-ifm" data-tab="ifm" aria-controls="panel-ifm" aria-selected="false" tabindex="-1">IFM</button><button class="tab" role="tab" id="tab-soil" data-tab="soil" aria-controls="panel-soil" aria-selected="false" tabindex="-1">Soil Carbon</button><button class="tab" role="tab" id="tab-redd" data-tab="redd" aria-controls="panel-redd" aria-selected="false" tabindex="-1">REDD+</button></div></nav><main class="shell"><section class="panel active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" ><div class="panel-head"><div class="eyebrow">Technical reference / 01</div><h2>Overview</h2><p>Executive summary, history, analytical foundations</p></div><div class="content" id="sources"><h3>Purpose and audience</h3>
+<p>Dendro Analytics is developing this technical reference to compare how different carbon-crediting registries and methodologies evaluate leakage within the same nature-based project type. The objective is to give project developers, investors, and carbon-credit buyers a practical, technically grounded guide to when leakage must be assessed, how deductions should be calculated, which evidence can support a zero-leakage determination, and what uncertainty remains.</p>
+<p>The comparison is organized by project type—not by individual project—so readers can understand how registry rules differ while holding the underlying activity and its ecological context conceptually constant. Project case studies illustrate the methods; they do not define the coverage of the guide.</p>
+<h3>Brief history and development of leakage accounting</h3>
+<p>Leakage emerged as a central accounting concern as project-based land-use mitigation expanded under the Kyoto Protocol and Clean Development Mechanism. Early afforestation/reforestation methodologies emphasized displaced agricultural activities and project-boundary emissions, while later voluntary standards introduced commodity-market models, spatial monitoring of displaced forest loss, prescribed risk factors, and more explicit treatment of indirect effects. As carbon projects expanded from terrestrial forests into tidal wetlands, improved management and agricultural soils, the range of potentially displaced activities and ecological pathways widened. This is a conceptual history; it does not imply that all registries adopted the same sequence of methods.</p>
+<h3>How to use this guide</h3>
+<p>Use the Overview tab for definitions, historical context, evidence principles, and a comparison across project types. Select ARR, Mangroves, IFM, Soil Carbon, or REDD+ for the corresponding project-type executive summary and full methodology reference. Each tab begins with the methodologies reviewed, how leakage is accounted for, and the main methodological differences; then follows applicability, exact verified equations, parameter/evidence matrices, mitigation, ecological effects where relevant, monitoring, uncertainty, and references.</p>
+<p>Case studies are presented as a compact, clearly labeled panel directly below each tab’s executive summary. The panel summarizes the project and analytical question and links to an expandable, separate case-study section. This preserves discoverability without overwhelming the main guide. Where a case study is not yet selected, show “Case study forthcoming” rather than an invented project.</p>
+<h3>Website navigation blueprint (not deployed)</h3>
+<p>OVERVIEW | ARR | MANGROVES | IFM | SOIL CARBON | REDD+</p>
+<p>Suggested interaction: one persistent horizontal tab bar; within each project-type tab, a compact section navigation (“Summary · Methods · Equations · Evidence · Monitoring · Case Study · Sources”). Provide collapsible detailed equations and evidence tables where space is limited, but do not hide applicability caveats or version labels. Case-study cards should carry a one-sentence question, project ID, and “Read case study” action; the full case study is a distinct subpage or expanded section.</p>
+<p>Leakage is the additional off-boundary GHG consequence of a project-induced change, not simply the existence of historical activities near a project. The principal causal approaches are activity shifting, commodity-market supply responses, spatial carbon exposure, prescribed jurisdictional factors, and ecological pathways. They estimate different mechanisms; their deductions cannot be interpreted as direct measurements of one common physical quantity.</p>
+<p class="table-caption">Table 2. Permitted outcome classifications for methodological leakage assessments.</p>
+<div class="table-scroll"><pre class="table-pre"> Outcome                                 Meaning                                     Reporting requirement
+                                                                                     State period, underlying mechanism,
+ Positive deduction                      Prescribed method returns tCO₂e &gt; 0
+                                                                                     activity and factors
+                                         Mandatory assessment supports no
+ Evidence-supported zero                                                             Identify exact screen and evidence
+                                         attributable impact
+ Exempt                                  Methodology authorizes omission             Identify qualifying condition
+ Unresolved                              Mandatory evidence missing                  Do not assign zero
+ Ineligible                              Applicability/eligibility condition fails   Do not assign fabricated deduction
+ Exploratory                             Substitution outside governing source       Label not methodology-compliant</pre></div><h3>1.1 Causal attribution</h3>
+<p>Apply three tests in sequence: (1) the project changes activity, commodity output or environmental conditions versus baseline; (2) the change creates an external response; (3) the response changes GHG emissions or carbon stocks. Regional use of a resource, or forest loss within a buffer, cannot by itself identify the project-caused component.</p>
+<h3>1.2 Mechanisms</h3>
+<p class="table-caption">Table 3. Leakage mechanisms, observable indicators and necessary counterfactuals.</p>
+<div class="table-scroll"><pre class="table-pre"> Mechanism                     Typical driver                      Observable indicator                  Important counterfactual
+                               Producer relocates grazing,         New location, activity                Would activity have
+ Activity shifting
+                               agriculture or harvesting           intensity, user identity              relocated anyway?
+                                                                                                         Would replacement
+                               Commodity supply falls and          Output deficit, prices,
+ Market leakage                                                                                          production occur without
+                               other producers respond             additional area
+                                                                                                         project?
+                               Offsite hydrology, salinity,                                              Would the offsite condition
+                                                                   Connected wetland, water
+ Ecological leakage            erosion or biogeochemical                                                 change without
+                                                                   table, GHG flux
+                               change                                                                    intervention?
+                               Deforestation activity moves
+                                                                   Forest area coverage and              Is shifted activity already
+ Jurisdictional leakage        beyond accounting
+                                                                   deforestation                         counted by jurisdiction?
+                               perimeter</pre></div>
+<h3>1.3 Boundaries and time</h3>
+<p>Record project/instance area, production footprint, receiving/hosting lands, leakage monitoring belt, hydrological connection, and jurisdictional accounting area separately. Report whether an equation produces annual, cumulative, or first-year emissions. Do not sum cumulative values over years. Include baseline and verification periods explicitly.</p>
+<h3>1.4 Prescribed evidence hierarchy versus analytical evidence quality</h3>
+<p>Use “prescribed” only where the methodology ranks data sources. Some frameworks accept credible estimates, surveys or expert attestations without a universal order. Every evidence row should state parameter, required data, observed source, historical period, spatial support, validation criterion, permitted fallback, monitoring frequency and uncertainty. Do not replace absent data with zero.</p>
+<h3>1.5 Common unit controls</h3>
+<p class="table-caption">Table 4. Common leakage variables, units and conversion checks.</p>
+<div class="table-scroll"><pre class="table-pre"> Variable                                 Expected unit                                      Watch for
+                                          head, kg, m³, tonne, animal-unit                   Stocks vs flow; animal head vs
+ Foregone commodity Q
+                                          equivalents per reporting period                   commodity mass
+                                                                                             Annual versus seasonal; market
+ Production yield G                       commodity units ha⁻¹ year⁻¹
+                                                                                             geography
+ Tree/SOC stock                           t C ha⁻¹ or tCO₂e ha⁻¹                             44/12 conversion only once
+ Activity area                            ha                                                 Pixel/parcel reconciliation and CRS
+ GHG emissions                            tCO₂e by gas and accounting period                 CH₄ GWP and emission factor basis</pre></div><p>Hydrological/ecological leakage is most prominent in tidal wetland restoration, but possible offsite impacts can also arise in rewetting, peatland restoration, forest hydrological engineering or other nature-based projects. The analytical sequence is intervention → connected boundary-crossing process → offsite change versus baseline → carbon-stock or GHG response → prescribed eligibility/accounting outcome.</p>
+<p>A conceptual external flux difference can be expressed as sum over connected external area, gas and time of (project flux − baseline flux) × area × appropriate GWP, plus stock change. This expression is ANALYTICAL ONLY, not a registry equation; negative net effects and baseline conventions require method-specific treatment.</p>
+<p class="table-caption">Table 16. Ecological leakage inputs, evidence and confounding risks.</p>
+<div class="table-scroll"><pre class="table-pre">    Input                                  Scientific evidence                     Risk of erroneous attribution
+                                           Tidal/drainage network, DEM, flow
+    Connected area                                                                 Circular buffers miss real connectivity
+                                           maps
+                                           Gauges and calibrated hydrodynamic
+    Water table and inundation                                                     Seasonality/tides
+                                           model
+    Salinity/sediment                      Repeated field data                     Weather/coastal variability
+                                           Stocks, depth, bulk density, forest
+    SOC and vegetation                                                             Proxy versus project response
+                                           inventory
+    CH₄/N₂O/CO₂                            Flux measurements, valid factors        On-site versus off-site and GWP choice</pre></div>
+<p>8. Cross-methodology comparison and quality controls</p>
+<h3>8.1 Parameter provenance register</h3>
+<p class="table-caption">Table 17. Source provenance labels and permitted inferences.</p>
+<div class="table-scroll"><pre class="table-pre">    Evidence label                         Definition                              Permitted inference
+                                           Verified exact source clause/equation   Can describe as binding if
+    V
+                                           inspected                               active/eligible
+    L                                      Program listing/version validated       Can state status; not full equations
+                                                                                   Can describe as proposed, not
+    D                                      Draft source/version
+                                                                                   mandatory
+                                           Primary source not completely
+    P                                                                              Do not claim exact compliance
+                                           inspected
+    A                                      Analyst scenario assumption             Exploratory only unless permitted</pre></div>
+<h3>8.2 Minimum reproducibility protocol</h3>
+<p> Record methodology, version, effective date, corrections, sections and source permalink.  Maintain separate equation implementations; harmonize shared empirical observations only where admissible.  Document baseline and project evidence by commodity, site, actor and reporting period.</p>
+<p> Check each unit and distinguish cumulative from incremental deductions.  State whether default factors can be replaced and what evidence is required.  Show source-derived values separately from assumptions, sensitivity values and alternative provider data.  Record whether a no-leakage finding is evidence-supported, exempt, unresolved or out of scope.</p>
+<h3>8.3 Quantitative uncertainty</h3>
+<p>Separate uncertainty in physical displacement, counterfactual production, economic replacement, receiving geography, forest/soil carbon stocks and measurements. A standardized conservative deduction may be more conservative for credit issuance while less accurate as a physical forecast. Maintain distinct columns for deduction magnitude, evidentiary confidence and causal interpretability.</p>
+<h3>8.4 Gaps and priority verification queue</h3>
+<p class="table-caption">Table 18. Remaining methodology provisions requiring primary-source verification.</p>
+<div class="table-scroll"><pre class="table-pre">                                           Provision requiring primary PDF
+    Priority                                                                       Current state
+                                           audit
+                                           VM0042 v2.2 corrected §8.4.3 leakage
+    1                                                                              Not equation-verified
+                                           equations and monitoring
+                                           VMD0055 v1.1 with May 2026
+    1                                                                              Not equation-verified
+                                           corrections, full leakage equations
+                                           Proposed VM0033 v3.0/VMD00LK exact
+    1                                                                              Draft version only
+                                           screening and evidence tests
+                                           SOCIALCARBON SCD0002 full
+    2                                                                              Not equation-verified
+                                           equations, hierarchies and monitoring
+                                           Isometric Reforestation v1.2 and
+    2                                                                              Not equation-verified
+                                           Mangrove v1.1 full modules
+                                           Gold Standard A/R v2.1 and Equitable
+    2                                                                              Not equation-verified
+                                           Earth M001 v1.2 exact formulae
+                                           Approved ACR IFM v2.1 final equations   Final method link verified; draft
+    2
+                                           vs Feb 2024 consultation                equations not promoted
+                                           CAR Forest v5.1 and Soil Enrichment
+    2                                                                              Not equation-verified
+                                           v1.1 exact leakage tables</pre></div>
+<p>Website implementation and editorial workflow This Word file is the editable master reference and website content specification, not a deployed tabbed page. The Overview and project-type headings map one-to-one to six website tabs. Each table caption is numbered in document order and should accompany the table when translated into HTML (&lt;caption&gt; or visible associated heading), including on mobile screens. Detailed case studies should be linked from compact callouts immediately below each project-type executive summary, with a distinct full-page or accordion view. No case-study assumptions should silently become methodology-wide statements.</p>
+<p>Keep the reviewed methodology requirements, source citations, “verified/proposed/unverified” status, and registry version labels visible independently from interactive content. Figures and future tables must receive sequential descriptive captions as well.</p>
+<p>9. Source bibliography and audit trail [S1 — VERIFIED] https://verra.org/wp-content/uploads/2026/01/VMD0054-Estimating-Leakage-from-the- Displacement-of-Agricultural-Activities-v1.1_FINAL.pdf</p>
+<p>[S2 — LISTING] https://verra.org/methodologies/vm0047-afforestation-reforestation-and-revegetation-v1-1/</p>
+<p>[S3 — VERIFIED] https://verra.org/wp-content/uploads/2023/09/VM0033-Methodology-for-Tidal-Wetland-and- Seagrass-Restoration-v2.1.pdf</p>
+<p>[S4 — DRAFT STATUS] https://verra.org/methodologies/revision-to-vm0033-methodology-for-tidal-wetland-and- seagrass-restoration-v2-1-2/</p>
+<p>[S5 — VERIFIED] https://globalgoals.goldstandard.org/standards/443_V1.0_BCFW_Sustainable-Management-of- Mangroves.pdf</p>
+<p>[S6 — APPROVED LISTING] https://acrcarbon.org/methodology/improved-forest-management-ifm-on-non-federal- u-s-forestlands/</p>
+<p>[S7 — PUBLIC COMMENT DRAFT, NOT FINAL] https://acrcarbon.org/wp-content/uploads/2024/02/IFM-Non- Federal-US-v2.1-Public-Comment-2024-02-01.pdf</p>
+<p>[S8 — PROPOSED] https://verra.org/methodologies/</p>
+<p>[S9 — LISTING] https://verra.org/methodologies/vm0042-improved-agricultural-land-management-v2-2/</p>
+<p>[S10 — MANDATORY CORRECTIONS NOTICE] https://verra.org/program-notice/corrections-and-clarifications-to- ialm-methodology-vm0042/</p>
+<p>[S11 — LISTING] https://verra.org/methodologies/vmd0055-estimation-of-emission-reductions-from-avoiding- unplanned-deforestation-v1-1/</p>
+<p>[S12 — MANDATORY CORRECTIONS NOTICE] https://verra.org/program-notice/corrections-and-clarifications-to- redd-module/</p>
+<p>[S13 — VERIFIED] https://www.artredd.org/wp-content/uploads/2021/12/TREES-2.0-August-2021-Clean.pdf</p>
+<p>10. Editorial and usage status This editable reference is a rigorous, consolidated review draft with selective primary-source equation validation —not a fully completed line-by-line audit of every framework. The verified equations and rules are separated explicitly from provision-level gaps, draft versions and conceptual analyses. The unfinished areas must be audited before presenting it as a complete registry compliance manual. No case-study calculations were developed and nothing was published.</p></div></section><section class="panel " id="panel-arr" role="tabpanel" aria-labelledby="tab-arr" hidden><div class="panel-head"><div class="eyebrow">Technical reference / 02</div><h2>ARR</h2><p>Afforestation, reforestation &amp; revegetation</p></div><aside class="case-card"><small>Featured case study · Project source</small><strong>Pachijal and Mira Watersheds · Ecuador · VCS 1080</strong><p>Why do different ARR frameworks assign different leakage deductions to displaced livestock activity?</p><a href="/arr-leakage-guide.html" >Open existing published case study</a></aside><div class="content" ><h3>ARR — Executive summary</h3>
+<p>This tab compares six approaches: Verra VM0047/VMD0054, SOCIALCARBON SCM0009/SCD0002, Isometric Reforestation, Gold Standard A/R, Equitable Earth M001, and the U.S.-specific Climate Action Reserve Forest Protocol. Leakage is principally considered through displaced agricultural, grazing or fuelwood production and its consequences outside planted land. Market-response methods infer replacement production and induced conversion; Gold Standard estimates the share of displaced activity affecting external trees; Equitable Earth</p>
+<p>applies known-destination or spatial carbon-exposure pathways; CAR uses prescribed risk classifications. Apparent differences in deductions may reflect different causal quantities, not just more or less conservative inputs. CAR is a methodological comparison, not a registrable Ecuadorian pathway.</p>
+<h3>Featured case study · VCS 1080, Pachijal and Mira Watersheds (Ecuador)</h3>
+<p>Question: How do the same grazing-displacement records produce different leakage deductions under different ARR methodologies? The compact website card should show project ID, historical activity, the compared methods and a “Read case study” link. Detailed livestock accounting, geospatial carbon-stock assumptions and results belong in a separate expandable study—not in the general methodology chapter. Status: case-study analysis to be updated after methodology verification.</p>
+<h3>2.1 Governing methods and status</h3>
+<p class="table-caption">Table 5. ARR methodologies, governing versions and accounting approaches.</p>
+<div class="table-scroll"><pre class="table-pre">                                                                                           Principal leakage
+ Framework                     Methodology                   Source status
+                                                                                           calculation
+                                                                                           Agriculture/fuelwood
+                                                             VERIFIED VMD0054 [S1];        displacement; market
+ Verra                         VM0047 v1.1 + VMD0054 v1.1
+                                                             LISTING VM0047 [S2]           response and native
+                                                                                           ecosystem conversion
+ SOCIALCARBON                  SCM0009 + SCD0002             PENDING exact PDF audit       Commodity displacement
+                                                                                           Market plus attributable
+ Isometric                     Reforestation v1.2            PENDING exact PDF audit
+                                                                                           activity shifting
+                                                                                           Displaced activities exposing
+ Gold Standard                 A/R v2.1                      PENDING exact PDF audit
+                                                                                           external tree biomass
+                                                                                           Known vs unknown hosting
+ Equitable Earth               M001 v1.2                     PENDING exact PDF audit
+                                                                                           area carbon exposure
+                                                                                           Agricultural viability-based
+ CAR                           U.S. Forest Protocol v5.1     PENDING exact PDF audit
+                                                                                           secondary effects; U.S.-only</pre></div>
+<h3>2.2 Verra VMD0054 v1.1 — exact verified rules</h3>
+<p>VMD0054 v1.1 is active from 13 January 2026. Under VM0047 the area-based approach uses it; the census-based approach has no land-use change and is exempt from leakage deductions. These are program-verified requirements. [S1, §§1, 4–6; S2]</p>
+<p>De minimis screening: agricultural/fuelwood production absent from enrolled lands during the TEN years before the start date, supported BOTH by remote sensing land-use analysis and landowner/manager attestations. This is stricter than a generic two-year abandonment statement. [S1, §4, PDF p.6]</p>
+<p>Calculate leakage for the entire project area for at least five years after project start. Grouped projects calculate for all instances for five years after the most recent instance addition. Displacement is a one-time occurrence; previously accounted leakage is not counted again. [S1, §5, PDF p.6]</p>
+<p>Historical reference period H is the LONGER of immediately preceding three years or a full crop rotation. [S1, §5.1.1, PDF p.6]</p>
+<p>BP[j,t] = (Σ(h=1…H) p[j,h] / H) × (1 + r[j])^t</p>
+<p>Source: VMD0054 v1.1, Eq. 1, §5.1.2, PDF p.7 <a href="#sources" class="source-ref">[S1]</a> BP is baseline commodity production; p historical production; r annual commodity yield growth; t elapsed years. New introduced cross-commodity production has BP=0. Monitored production is averaged over the current observation window (Eq. 2); change in production is estimated in Eq. 3. [S1, §5.1.2–5.1.3, pp.7–8]</p>
+<p>Historical production source order is prescribed (where available and verifiable):</p>
+<p> (1) grower/management records, invoices and machine or sensor logs  (2) validated and calibrated remote sensing in a comparable region/commodity  (3) recent national or subnational published census averages for similar ownership/holdings  (4) for fuelwood only, IPCC regional aboveground biomass growth where regional/national averages are unavailable</p>
+<p>Important internal nuance: §6.1 parameter p[j,h] further specifies priority of grower records or reliable remote sensing; then regional census; then national census; then IPCC fuelwood. It also requires a signed farmer/landowner attestation and observation years recorded. Use the complete parameter table for any compliance calculation. [S1, §5.1.2 and §6.1, pp.7, 17–18]</p>
+<p>Leakage-only default factors: displaced agricultural commodities IS=75%, NL=40%; displaced fuelwood IS=100%, NL=100%. Cross-commodity accounting instead uses IS=100%, NL=100% for relevant displaced and introduced agricultural commodities; national production increasing and domestic production of introduced commodity must be demonstrated. [S1, §5.3 Table 1, pp.12–13]</p>
+<p>INL[j,t] = l[j,t] × IS[j] × NL[j] / G[j,t]</p>
+<p>Source: VMD0054 v1.1, Eq. 9, §5.3, PDF p.14 <a href="#sources" class="source-ref">[S1]</a> INL is newly brought land or land spared; l is net commodity change subject to leakage; G is new-land yield. Negative land sparing may result from qualified cross-commodity accounting. When leakage-only factors are changed to a less conservative value, peer-reviewed studies or relevant government reports must justify the deviation. [S1, §5.3, pp.12–14]</p>
+<p>ΔSOC = SOCref × [1 − (fLU × fMG × fIN)]</p>
+<p>Source: VMD0054 v1.1, Eq. 12, §5.4, PDF p.16 <a href="#sources" class="source-ref">[S1]</a> LK[t] = AL[t] × ΔCS × (44/12) + ELM[t]</p>
+<p>Source: VMD0054 v1.1, Eq. 13, §5.5, PDF p.16 <a href="#sources" class="source-ref">[S1]</a> LK[t] is cumulative leakage through time t, AL[t] area generating emissions, ΔCS biomass plus SOC carbon loss per hectare, ELM[t] accumulated mitigation emissions. Reference ecosystem is forest unless conditions allow the dominant native ecoregion; the module specifies a 0.1% annual national gross-deforestation test over the preceding ten years for one alternative. [S1, §§5.4–5.5]</p>
+<p>Mitigation-area incremental fertilizer/fossil fuel emissions must be included; fertilizer uses VM0047 §8.2.2.2. Regional yield growth is preferred at smallest adequate administrative division; FAOSTAT for crop commodities if needed; 2.5% fallback permitted. r is monitored at each event. [S1, §§5.2.2, 6.2]</p>
+<h3>2.3 ARR cross-framework evidence register</h3>
+<p class="table-caption">Table 6. ARR parameter/evidence comparison across model classes.</p>
+<div class="table-scroll"><pre class="table-pre">                                  Market model
+    Parameter                     (Verra/SOCIALCARBON/Iso       Activity/spatial/risk models     Status
+                                  metric)
+                                  Historical commodity
+    Pre-project commodity                                       Activity area, agents, grazing   VERIFIED VMD0054; other
+                                  records, production growth,
+    output                                                      or harvesting presence           exact hierarchies pending
+                                  monitoring
+                                                                Gold Standard grazing
+                                  New-land yields and market                                     PENDING alternative
+    Receiving area / yield                                      capacity; Equitable Earth
+                                  geography                                                      method clauses
+                                                                hosting-area stocks
+                                                                No uniform elasticity in GS,     VERIFIED VMD0054 defaults
+    Market assumptions            IS, NL or elasticities
+                                                                EE or CAR                        only</pre></div>
+<p>Ecoregion biomass/SOC Tree carbon, P95 spatial VERIFIED VMD0054 SOC; Carbon exposure conversion stock or credited stock other exact text pending Five-year minimum Protocol-specific spatial or VERIFIED VMD0054; others Monitoring VMD0054; post-start year-1 accounting pending instances</p>
+<h3>2.4 Interpretive and compliance cautions</h3>
+<p> Do not equate every displaced grazing head with new forest conversion.  If receiving pasture is available, identify capacity, current use, land condition and required mitigation qualifications.  A spatial biomass P95 from a substitute provider is an exploratory sensitivity unless accepted by the original methodology.  An Isometric proposed Market Leakage Module parameter cannot silently replace the active protocol value.  CAR US Forest Protocol cannot certify an Ecuadorian case; cross-method comparisons must label geographic inapplicability.</p></div></section><section class="panel " id="panel-mangroves" role="tabpanel" aria-labelledby="tab-mangroves" hidden><div class="panel-head"><div class="eyebrow">Technical reference / 03</div><h2>Mangroves</h2><p>Coastal restoration and ecological leakage</p></div><aside class="case-card"><small>Featured case study · Project source</small><strong>Sine-Saloum and Casamance · Senegal · VCS 2834</strong><p>What evidence justifies zero activity-shifting, market, and ecological leakage?</p><a href="https://registry.verra.org/verra/public/program/VCS/projects/2834" target="_blank" rel="noopener noreferrer">Open project record</a></aside><div class="content" ><h3>Mangrove restoration — Executive summary</h3>
+<p>This tab compares Verra VM0033 v2.1 and proposed v3.0/VMD00LK, Isometric Mangrove Restoration and Gold Standard Sustainable Management of Mangroves. The comparison explicitly separates activity-shifting, market and ecological leakage: restored tidal wetlands may affect aquaculture, fishing, wood collection or other production while also changing off-site hydrological and biogeochemical conditions. VM0033 v2.1 relies strongly on applicability screening; proposed v3.0 introduces expanded foregone-production controls; Isometric uses commodity/actor assessments and eligibility restrictions; Gold Standard estimates displaced activity affecting external tree carbon. A zero commodity-leakage deduction does not independently establish negligible off-site hydrological effects.</p>
+<h3>Featured case study · VCS 2834, Sine-Saloum and Casamance (Senegal)</h3>
+<p>Question: Under which evidence standards can the original, independently validated zero-leakage finding be justified for activity-shifting, market and ecological effects? The compact website card should identify AR-AM0014 as the historical method and the alternative frameworks assessed. Detailed conclusions and source exhibits remain in an expandable or linked study. Status: PD and validation materials available; cross-method evidence audit to be completed.</p>
+<h3>3.1 Scope and status</h3>
+<p class="table-caption">Table 7. Mangrove methodology versions, status and governing sources.</p>
+<div class="table-scroll"><pre class="table-pre">    Framework                   Version                      Status                         Verified source
+    Verra                       VM0033 v2.1                  Active since Sep 2023          Primary PDF inspected [S3]
+                                VM0033 v3.0 + VMD00LK        DRAFT: independent expert      Program development
+    Verra
+                                v1.0                         review Nov/Dec 2026            record [S4]
+                                                             Published; exact PDF
+    Isometric                   Mangrove Restoration v1.1                                   PENDING
+                                                             pending audit
+                                Sustainable Management of                                   Primary method §§5.9, 8.1
+    Gold Standard                                            Published
+                                Mangroves v1.0                                              verified [S5]</pre></div>
+<h3>3.2 VM0033 v2.1 — applicability and ecological leakage</h3>
+<p>VM0033 v2.1 §4 screens pre-project activity potentially displaced outside the area. Qualifying alternatives include documented abandonment, noncommercial productivity constraints and continued comparable production under the exact specified tests. It is not sufficient simply to cite degraded land cover. [S3, §4, pp.9–12]</p>
+<p>Explicit exclusion: §4 states the methodology is not applicable where hydrological connectivity of the project area with adjacent areas causes a significant increase in GHG emissions outside the project area. It also excludes certain lowering of water tables, commercial forestry baselines, organic-soil burning and nitrogen fertilizer use. [S3, §4, PDF p.12]</p>
+<p>Continued compliance with applicability must be monitored; methodology §9 includes project implementation, geospatial boundary recording, hydrology, sampling, and data archiving. §9.3 describes project and stratification monitoring; where prescribed, water gauges must be located and readings compared to models or expert judgment. These are not blanket fixed-frequency rules for every project. [S3, §9, especially pp.105–107]</p>
+<h3>3.3 Proposed VM0033 v3.0 / VMD00LK</h3>
+<p>The 2026 consultation separated biomass/dead wood (VMD00BM), tidal wetland soils (VMD00TW), tidal wetland ARR (VMD00ARR), and leakage (VMD00LK). The new leakage method draws heavily on VMD0054, but draft text and monitoring rules must be checked before using specific thresholds as binding. <a href="#sources" class="source-ref">[S4]</a></p>
+<p>Status of claims such as 100% mitigation of foregone production, and the 90% continued-output screening threshold: previously identified during earlier research, but NOT independently verified against the draft PDF in this edition; mark PENDING, not as an active requirement. No mandatory numerical v3.0 leakage result should be presented from this draft alone.</p>
+<h3>3.4 Gold Standard Mangroves — exact verified equations</h3>
+<p>§5.9.1 covers wood collection, timber harvesting, agriculture including shrimp cultivation, and livestock. Leakage is assessed by management unit (MU) and deducted in the first year (t=1). [S5, §5.9, pp.24–25]</p>
+<p>Leakage[MU,t] = Leakage[project area] / Eligible planting area</p>
+<p>Source: Gold Standard Mangroves v1.0 Eq. 9, §5.9.2, PDF p.24 <a href="#sources" class="source-ref">[S5]</a> Leakage[project area] = Activity area × % activity shift × CO₂ tree stock</p>
+<p>Source: Gold Standard Mangroves v1.0 Eq. 10, §5.9.3, PDF p.25 <a href="#sources" class="source-ref">[S5]</a> Leakage[project area] = Displaced heads × Grazing capacity × CO₂ tree stock</p>
+<p>Source: Gold Standard Mangroves v1.0 Eq. 11, §5.9.4, PDF p.25 <a href="#sources" class="source-ref">[S5]</a> For Equations 10–11, if the receiving area is not known, average tree-biomass stock of natural forest in the host country is specified. Displaced livestock heads must be expected to affect tree biomass, not simply all heads moved. Data may come from credible estimates or representative survey. [S5, §5.9.3–5.9.4]</p>
+<p>Monitoring table §8.1, parameter SMM-9 specifies leakage monitoring at least ONCE during a five-year certification cycle. This is separate from the up-front first-year deduction. [S5, §8.1, p.34]</p>
+<h3>3.5 Three-track ecological-leakage analysis</h3>
+<p class="table-caption">Table 8. Mangrove ecological, activity-shifting and market leakage pathways.</p>
+<div class="table-scroll"><pre class="table-pre"> Track                                    Causal chain                              Evidence and status
+                                          Planting/management → fishing,
+                                                                                    Document user and specific site use,
+ Activity shifting                        aquaculture, wood or livestock activity
+                                                                                    not just regional resource reliance
+                                          relocation → offsite biomass loss</pre></div>
+<p>Commodity loss → external Apply only if applicable method Market replacement → conversion provides market model Project intervention → connected VM0033 §4 applicability VERIFIED; Ecological hydrology/salinity/sediment change → other protocols PENDING exact external SOC/vegetation/CH₄/N₂O effect provisions</p>
+<p>Scientific study design: identify physical intervention; map tidal channels and boundary crossings; quantify before/after water table, salinity and inundation where relevant; estimate off-site stock and gas response; test against no-project conditions. A planting-only intervention cannot be assumed automatically to have either zero or positive hydrological leakage.</p>
+<p>Separate project emissions from leakage: CH₄ emitted within restored mangroves belongs to on-boundary GHG accounting where required. Off-boundary project-induced increases may constitute ecological leakage; avoid double counting.</p>
+<h3>3.6 Mangrove evidence matrix</h3>
+<p class="table-caption">Table 9. Mangrove evidence-sufficiency comparison by methodology.</p>
+<div class="table-scroll"><pre class="table-pre"> Evidence                VM0033                     Proposed v3              Isometric                Gold Standard
+                                                                             Actor/production
+                         §4 applicability           Draft screening                                   §5.9 activity area and
+ Pre-project site use                                                        classification
+                         [verified]                 [pending]                                         shift [verified]
+                                                                             [pending]
+                         §4 significant offsite                                                       §5.10 other emissions;
+                                                    Draft wetland module     Ecological eligibility
+ Hydrology               GHG screening                                                                ecological treatment
+                                                    [pending]                [pending]
+                         [verified]                                                                   to audit
+                                                                                                      Area/fraction or
+ Commodity               Conditional if             Foregone-output rules    Conditional market
+                                                                                                      affected heads
+ quantities              productive use             [pending]                [pending]
+                                                                                                      [verified]
+                         §9 continued                                        Leakage monitoring       SMM-9 ≥1 per 5-year
+ Monitoring                                         Draft timing [pending]
+                         applicability [verified]                            zone [pending]           cycle [verified]</pre></div></div></section><section class="panel " id="panel-ifm" role="tabpanel" aria-labelledby="tab-ifm" hidden><div class="panel-head"><div class="eyebrow">Technical reference / 04</div><h2>IFM</h2><p>Improved forest management</p></div><aside class="case-card"><small>Featured case study · In development</small><strong>Case study forthcoming</strong><p>A documented timber-production reduction project will be selected.</p></aside><div class="content" ><h3>IFM — Executive summary</h3>
+<p>This tab compares Verra IFM approaches (including VM0045), ACR IFM, the Climate Action Reserve U.S. Forest Protocol, and Verra’s proposed IFM leakage tool. IFM leakage generally begins with project-caused differences in marketable timber supply rather than simply additional carbon retained in a stand. Direct activity shifting concerns harvesting on other controlled lands; market leakage reflects compensating harvesting by other producers. Methods differ between ownership-wide controls, tiered or prescribed deductions, and regionally modeled timber-market response. Baseline harvest credibility and consistent timber-product units are central to every comparison.</p>
+<h3>Case study · Forthcoming</h3>
+<p>Proposed selection criterion: a documented IFM project with baseline and project harvest schedules, verified wood-product output, ownership context and evidence of the applicable market-leakage deduction. Keep the website card short until a suitable public project is identified.</p>
+<h3>4.1 Scope and mechanisms</h3>
+<p>IFM leakage is driven by project-induced reductions in merchantable timber supply, direct transfer of harvesting to related properties, and market substitution by other timber producers. The carbon increment credited in the project is not equal to the timber-output deficit. A sound assessment reports volumes, product grades, baseline harvest feasibility, timing and receiving geography.</p>
+<h3>4.2 Methods</h3>
+<p class="table-caption">Table 10. IFM methodology scope, status and verification coverage.</p>
+<div class="table-scroll"><pre class="table-pre"> Method                                  Current status / scope                     Audit status
+                                         Dynamic matched national forest
+                                                                                    LISTING; exact leakage equations
+ Verra VM0045 v1.2                       inventory baseline; distinct leakage
+                                                                                    pending
+                                         assessment required
+ Proposed Verra M0404                    IFM leakage tool, Nov 2026 consultation    DRAFT; complete text pending
+                                                                                    APPROVED listing verified [S6]; draft
+ ACR IFM Non-Federal U.S.
+                                         Approved 1 July 2024                       equation references inspected, final
+ Forestlands v2.1
+                                                                                    text pending
+ CAR US Forest Protocol v5.1             Protocol-defined IFM secondary effects     PENDING exact text</pre></div>
+<h3>4.3 ACR evidence and leakage framework</h3>
+<p>ACR final v2.1 is approved since July 1, 2024 <a href="#sources" class="source-ref">[S6]</a>. The publicly accessible February 2024 COMMENT DRAFT includes §5.4 market leakage, Equation 17 for output reductions below 5%, Equations 18–20 for other tiers, and §5.3 activity shifting. The figures in this draft should not automatically be asserted to be identical to final published rules. [S7: public-comment draft, pp.61–62]</p>
+<p>For documentary analysis, obtain final approved v2.1 and verify each conditional branch, landowner eligibility and equation before application. A final-method audit cannot be substituted by the pre-approval draft.</p>
+<p class="table-caption">Table 11. IFM parameter evidence requirements and consequences.</p>
+<div class="table-scroll"><pre class="table-pre"> Parameter                               Data and evidence                          Consequence
+                                         Management plans, schedules, product-
+ Baseline merchantable volume                                                       Comparator for timber reduction
+                                         class allocation
+                                         Harvest reports, mill receipts, periodic
+ Project merchantable volume                                                        Observed output
+                                         inventory
+                                         Ownership/control and harvest
+ Other managed lands                                                                Direct activity-shifting assessment
+                                         histories
+                                         Consistent denominator and averaging       Selects prescribed factor or market
+ Output reduction fraction
+                                         period                                     model
+ Ownership eligibility                   Legal owner, acreage, category             Potential differentiated tier
+                                         Publicly documented parameters and
+ Regional market model                                                              Alternative to default where allowed
+                                         validation
+                                         Harvested wood carbon and decay
+ Wood-product pools                                                                 Avoid duplicate carbon treatment
+                                         accounting</pre></div>
+<h3>4.4 Verra IFM and market-response modeling</h3>
+<p>The proposed 2026 IFM leakage tool is intended to estimate regional market leakage using modeled timber- market response; it must not be represented as mandatory while in consultation. <a href="#sources" class="source-ref">[S8]</a> Baseline matching under VM0045 addresses the credited project counterfactual, not by itself all off-boundary harvesting.</p>
+<h3>4.5 Monitoring and uncertainty</h3>
+<p>Assess harvest at consistent intervals and product classes; compare baseline and actual delivered production, other-land harvest trends, ownership changes, and appropriate market factors. Attribution uncertainty is high where regional harvesting rises due to commodity price changes unrelated to a project. Exact reporting/monitoring intervals are PENDING verification for each IFM standard.</p></div></section><section class="panel " id="panel-soil" role="tabpanel" aria-labelledby="tab-soil" hidden><div class="panel-head"><div class="eyebrow">Technical reference / 05</div><h2>Soil Carbon</h2><p>Agricultural soil carbon</p></div><aside class="case-card"><small>Featured case study · In development</small><strong>Case study forthcoming</strong><p>A project with observable yield or grazing changes will be selected.</p></aside><div class="content" ><h3>Agricultural soil carbon — Executive summary</h3>
+<p>This tab compares Verra VM0042 (with its applicable revisions and corrections), the Climate Action Reserve Soil Enrichment Protocol, and Gold Standard SOC framework/activity rules. Leakage can arise from project-induced crop or livestock production deficits, relocated grazing, and diverted residues or organic amendments. It is not identical to yield variation or to uncertainty in soil carbon measurements. The frameworks differ in their tests for sustained or attributable production changes, their treatment of displaced livestock, and whether commodity replacement is modeled through land-conversion factors or other prescribed approaches. The precise relevant module must be identified for each practice.</p>
+<h3>Case study · Forthcoming</h3>
+<p>Proposed selection criterion: a public SOC project with pre/post crop or livestock production, documented practice changes, and the underlying leakage tests. The case study should distinguish project-caused production effects from weather and regional yield trends.</p>
+<h3>5.1 Causal pathways</h3>
+<p>Changes in SOC management may reduce crop productivity, alter livestock stocking and feed supply, or divert organic amendments and residues. A lower yield is not itself leakage; the offsite response and carbon effect must be identified. On-farm fertilizer N₂O or fuel emissions are project emissions where prescribed, not automatically leakage.</p>
+<h3>5.2 Method and version matrix</h3>
+<p class="table-caption">Table 12. Soil-carbon methodologies and version status.</p>
+<div class="table-scroll"><pre class="table-pre"> Framework                              Method                                 Verified status
+                                                                               Active from 21 Oct 2025; June 11 2026
+ Verra                                  VM0042 v2.2
+                                                                               corrections MANDATORY [S9]
+                                                                               Also active; separate corrections Oct
+ Verra                                  VM0042 v2.1
+                                                                               2025 [S9]
+                                                                               Method exists; leakage appendix exact
+ CAR                                    U.S. Soil Enrichment Protocol v1.1
+                                                                               text pending
+                                        SOC Framework + applicable activity    Framework/model requirements
+ Gold Standard
+                                        modules                                distinct; exact clauses pending</pre></div>
+<h3>5.3 VM0042 v2.2 leakage</h3>
+<p>The official version history states §8.4.3 productivity decline leakage was REPLACED by procedures from VMD0054. Corrections effective 11 June 2026 pertain to equations for leakage from production declines and are required for users of VM0042 v2.2. [S9, S10]</p>
+<p>Do NOT simply quote VMD0054 Eq. 13 as the complete VM0042 leakage calculation: the VM0042 v2.2 corrected linkage and section-specific treatment need the actual corrected PDF equation-by-equation audit. That audit is pending in this edition.</p>
+<p class="table-caption">Table 13. Soil-carbon evidence and production displacement criteria.</p>
+<div class="table-scroll"><pre class="table-pre"> Evidence category                       Minimum scientific question                   Methodology status
+                                         Did adoption cause a sustained project-
+ Crop yields                                                                           Use VM0042 §8.4.3 + corrections
+                                         attributable decline?
+                                         Did livestock output shift offsite or total
+ Grazing                                                                               Protocol-specific
+                                         production change?
+                                         What was counterfactual use: energy,
+ Residue diversion                                                                     VM0042 §8.4.4 version-specific
+                                         feed, bedding, on-field SOC?
+                                         Was carbon or input production
+ Imported amendments                                                                   Method-specific source boundary
+                                         displaced elsewhere?
+                                         Did replacement use new natural land
+ External conversion                                                                   VMD0054 where incorporated
+                                         or existing capacity?
+                                         What is on-site SOC response and
+ SOC sampling/model                                                                    Separate from leakage attribution
+                                         uncertainty?</pre></div>
+<h3>5.4 CAR and Gold Standard</h3>
+<p>For CAR, livestock movement and sustained primary cash-crop yield declines should be traced to the U.S. Soil Enrichment Protocol Appendix C; equation-level details and thresholds are PENDING direct primary-PDF verification. For Gold Standard, SOC model guidance does not replace the leakage accounting provisions in the applicable SOC framework/activity module. Do not apply Verra commodity-market defaults across these frameworks.</p>
+<h3>5.5 Monitoring</h3>
+<p>Record field/quantification unit, practices, yield, production, stocking rate, crop rotation, amendment mass/source, soil carbon observations and any off-boundary source changes. For VM0042, the exact monitoring interval for the corrected leakage rules must be read together with §8.4.3 and the applicable VMD0054 §6.2 entries; generic five-year cadence is not adequate as a universal rule.</p></div></section><section class="panel " id="panel-redd" role="tabpanel" aria-labelledby="tab-redd" hidden><div class="panel-head"><div class="eyebrow">Technical reference / 06</div><h2>REDD+</h2><p>Forest conservation and jurisdictional accounting</p></div><aside class="case-card"><small>Featured case study · In development</small><strong>Case study forthcoming</strong><p>A project with leakage monitoring and jurisdictional data will be selected.</p></aside><div class="content" ><h3>REDD+ — Executive summary</h3>
+<p>This tab compares Verra VM0048/VMD0055, relevant legacy REDD and timber-market modules, and ART TREES jurisdictional accounting. Leakage includes displaced deforestation agents, timber/fuelwood extraction, commodity-market responses and shifts across jurisdictional boundaries. Project frameworks may require external spatial monitoring and attribution, whereas ART TREES applies standardized leakage deductions tied to subnational forest coverage. The main difference is the accounting scale and definition of externality: a shift can be outside a project but inside the jurisdiction. Numerical deductions should not be compared without specifying their accounting boundary and avoiding double counting.</p>
+<h3>Case study · Forthcoming</h3>
+<p>Proposed selection criterion: a public REDD+ project with a defined leakage area, measured historical and monitoring-period forest loss, and disclosed jurisdictional baseline or nesting details. Display as a compact website card with a linked full study.</p>
+<h3>6.1 Mechanisms</h3>
+<p>Project activities can shift agricultural expansion, timber extraction, fuelwood demand, and deforestation agents. Under jurisdictional accounting, shifts within the accounting geography may already be captured in area-level monitoring. Cross-border shifts require separate treatment where prescribed. Nearby deforestation without causal evidence is not automatically leakage.</p>
+<h3>6.2 Methods</h3>
+<p class="table-caption">Table 14. REDD+ methodology families and source status.</p>
+<div class="table-scroll"><pre class="table-pre"> Framework                              Methodology                            Source status
+                                                                               Active module; 13 May 2026 corrections
+ Verra                                  VM0048 + VMD0055 v1.1
+                                                                               mandatory [S11, S12]
+                                        Legacy REDD methodologies +            Exact registered version must be
+ Verra
+                                        VMD0011 where applicable               determined
+                                                                               §7.2.1 and Equation 9 directly verified
+ ART                                    TREES v2.0
+                                                                               [S13]</pre></div>
+<h3>6.3 ART TREES v2.0 — exact verified provision</h3>
+<p>TREES §7.2.1 uses forest-area share of national forest area included in the TREES accounting area to select a leakage deduction, covering activity-shifting and market leakage. Table 3: &lt;25% → 20%; 25–60% → 10%; 60–90% → 5%; &gt;90% → 0%. Boundaries as printed should be used without extrapolating undisclosed decimal rounding rules. [S13, PDF p.44]</p>
+<p>LEAK[t] = (GHG_ER[t] + GHG_REMV[t]) × Leakage%</p>
+<p>Source: ART TREES v2.0, Eq. 9, §7.2.1, PDF p.44 <a href="#sources" class="source-ref">[S13]</a> The formula applies to the standard-defined GHG emission reductions and removals of the year, not a voluntary estimate of external deforestation hectares. The deduction is a standardized jurisdictional accounting rule and not direct evidence that a fixed percent of agents relocated.</p>
+<h3>6.4 Verra VM0048 / VMD0055</h3>
+<p>VMD0055 v1.1 is active for avoiding unplanned deforestation. Corrections effective May 13, 2026 cover seven corrections and six clarifications on leakage, baseline validity and reporting. [S11, S12] The complete leakage formula and monitoring sections must be extracted from the corrected original module before making compliance claims; not verified in this edition.</p>
+<p class="table-caption">Table 15. REDD+ evidence parameters and attribution constraints.</p>
+<div class="table-scroll"><pre class="table-pre"> Parameter                              Evidence type                          Attribution caveat
+ Project boundary                       Validated spatial forest geometry      Boundary differs from leakage area
+                                                                               Not arbitrary project-selected regional
+ Allocated jurisdiction activity data   Approved allocation and version
+                                                                               rate
+ Forest carbon stocks                   Stratum-specific validated inventory   Include only required pools
+ External forest loss                   Classification and monitoring dates    Not all loss caused by project
+                                        User behavior, land use, commodity
+ Agents/commodities                                                            Direct shift versus market effect
+                                        data
+                                        Accounting geography and credited      Avoid project + jurisdiction double
+ Jurisdictional nesting
+                                        emissions                              counting</pre></div>
+<h3>6.5 Leakage attribution</h3>
+<p>Assess whether external deforestation is caused by project restrictions, rather than roads, commodity prices, settlement expansion, tenure or unrelated policy. Different accounting methods can substitute prescribed factors for explicit causal estimates; present standardized deductions as accounting conventions, not physical observations.</p></div></section></main><footer class="footer"><div class="shell">© 2026 Dendro Analytics · Unlisted review draft · No changes to the existing ARR guide</div></footer><script>(function(){const tabs=[...document.querySelectorAll('[role="tab"]')],panels=[...document.querySelectorAll('[role="tabpanel"]')];function choose(id,push=true){if(!tabs.some(x=>x.dataset.tab===id))id='overview';tabs.forEach(b=>{let on=b.dataset.tab===id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});panels.forEach(p=>{let on=p.id==='panel-'+id;p.hidden=!on;p.classList.toggle('active',on)});if(push)history.replaceState(null,'','#'+id);window.scrollTo({top:0,behavior:'instant'})}tabs.forEach((b,i)=>{b.addEventListener('click',()=>choose(b.dataset.tab));b.addEventListener('keydown',ev=>{let n=ev.key==='ArrowRight'?1:ev.key==='ArrowLeft'?-1:0;if(n){ev.preventDefault();let t=tabs[(i+n+tabs.length)%tabs.length];choose(t.dataset.tab);t.focus()}})});window.addEventListener('hashchange',()=>choose(location.hash.slice(1),false));if(location.hash)choose(location.hash.slice(1),false)})();</script></body></html>
