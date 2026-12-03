@@ -1,0 +1,9 @@
+source,version,registry_document_id,url,local_sha256,use
+Project description,9.3; 26 June 2025,110200000286642,https://registry.verra.org/verra/public/program/VCS/projects/2834,20c8bc581becb1111397790575329c7f09515ff4a4f6b05caeb71885b3309af8,Project facts and original leakage assessment
+Validation report,1.3; 2 July 2025,110200000339684,https://registry.verra.org/verra/public/program/VCS/projects/2834,d032e12a3642d919664f8c06dbd1b602624066dd5188519c33acfa5a02c94a6a,Independent validation conclusion
+Boundary KML,Listed 2503; internal name 2506_FINAL,110200000351243,https://registry.verra.org/verra/public/program/VCS/projects/2834,c0d182915f9ae3e3434f00490b8d673307a8bce87cdc3d52a64eaa83c6ab0014,Optional geometry audit; download original from registry
+VM0033 v2.1,See linked source,,https://verra.org/wp-content/uploads/2023/09/VM0033-Methodology-for-Tidal-Wetland-and-Seagrass-Restoration-v2.1.pdf,,Alternative-method comparison; not project registration claim
+Verra proposed revision,See linked source,,https://verra.org/methodologies/revision-to-vm0033-methodology-for-tidal-wetland-and-seagrass-restoration-v2-1-2/,,Alternative-method comparison; not project registration claim
+Isometric Mangrove v1.1,See linked source,,https://registry.isometric.com/protocol/mangrove/1.1/1.1.0,,Alternative-method comparison; not project registration claim
+Gold Standard Mangroves v1.0,See linked source,,https://globalgoals.goldstandard.org/standards/443_V1.0_BCFW_Sustainable-Management-of-Mangroves.pdf,,Alternative-method comparison; not project registration claim
+Gold Standard Wetlands Requirements v1.0,See linked source,,https://globalgoals.goldstandard.org/standards/204_V1.0_AR_BCFW_Blue-Carbon-and-Freshwater-Wetlands-Activity-Requirements.pdf,,Alternative-method comparison; not project registration claim
