@@ -1,0 +1,24 @@
+parameter,value,unit,evidence_status
+area,100,ha,hypothetical
+baseline_harvest,5,tCO2e/ha,hypothetical weighted donor mean
+project_harvest,2,tCO2e/ha,hypothetical
+permanent,0,boolean,hypothetical
+project_stock_ratio,0.5,fraction,hypothetical
+national_stock_ratio,0.5,fraction,hypothetical
+baseline_output,100,m3 over crediting period,hypothetical
+project_output,70,m3 over crediting period,hypothetical
+qualifying_small_owners,1,boolean,hypothetical eligibility prerequisite
+carbon_benefit,1000,tCO2e,hypothetical stock plus wood-product benefit
+volume_one,60,m3,hypothetical
+volume_two,40,m3,hypothetical
+factor_one,0.2,fraction,hypothetical not GTM lookup
+factor_two,0.5,fraction,hypothetical not GTM lookup
+basal_area_one,70,m2,hypothetical
+basal_area_two,30,m2,hypothetical
+rate_one_start,0.12,fraction,hypothetical not GTM output
+rate_two_start,0.22,fraction,hypothetical not GTM output
+rate_one_end,0.22,fraction,hypothetical not GTM output
+rate_two_end,0.32,fraction,hypothetical not GTM output
+interpolation_year,5,year in ten-year interval,hypothetical
+stored,1000,tCO2e,hypothetical
+counterfactual,400,tCO2e,hypothetical

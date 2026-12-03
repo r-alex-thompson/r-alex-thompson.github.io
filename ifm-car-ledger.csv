@@ -1,0 +1,6 @@
+"year","baseline_tCO2e","actual_tCO2e","cumulative_harvest_difference","full_balance","annual_signed_adjustment","cumulative_signed_adjustment","uncredited_carryover"
+1,100,60,-40,-8,-8,-8,0
+2,100,120,-20,-4,4,-4,0
+3,100,140,20,4,4,0,4
+4,100,80,0,0,0,0,0
+5,100,50,-50,-10,-10,-10,0

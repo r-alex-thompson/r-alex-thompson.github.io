@@ -1,0 +1,6 @@
+"pathway","rate","accounting_base_tCO2e","positive_deduction_tCO2e","status"
+"VM0045 v1.2",0.1,300,30,"Conditional hypothetical calculation"
+"M0404 proposed factor only",0.32,NA,NA,"Draft; parent accounting base not supplied"
+"ACR v2.1 default",0.2,1000,200,"Conditional; ownership and activity-shifting eligibility not established"
+"Isometric Deferred Harvest",0.2,600,120,"Conditional; schedule and eligibility invented"
+"Isometric Logged to Protected printed base",0.2,1000,200,"Conditional; differing published base requires applicability resolution"
