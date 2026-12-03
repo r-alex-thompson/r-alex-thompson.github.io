@@ -1,0 +1,4 @@
+"buffer_km","available_cells","mean_living_tco2_ha","p95_living_tco2_ha","initial_exposure_tco2","status"
+5,63580,292.141430610727,746.98745,117650.523375,"Exploratory ESA; analyst geography; incomplete boundary and raster coverage not resolved"
+10,186230,268.710881922032,719.63298,113342.19435,"Exploratory ESA; analyst geography; incomplete boundary and raster coverage not resolved"
+20,528898,278.936077676074,709.11203,111685.144725,"Exploratory ESA; analyst geography; incomplete boundary and raster coverage not resolved"
