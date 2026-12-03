@@ -1,0 +1,17 @@
+parameter,value,unit,evidence_status
+avoided_emissions,10000,tCO2e,hypothetical common accounting anchor
+avoided_area,100,ha,hypothetical
+belt_monitored_carbon,1500,tCO2e cumulative,hypothetical
+belt_baseline_carbon,1000,tCO2e cumulative,hypothetical
+belt_other_excess,20,tCO2e cumulative,hypothetical positive other-GHG excess
+migrant_fraction,0.2,fraction,hypothetical not project survey
+outside_factor,150,tCO2e/ha,hypothetical not allocated project factor
+wood_market,200,tCO2e,hypothetical independently established component
+implementation_emissions,30,tCO2e,hypothetical
+extraction_loss_hectares,10,ha-equivalent fractional loss,hypothetical equal-carbon landscape
+conversion_loss_hectares,30,ha-equivalent fractional loss,hypothetical equal-carbon landscape
+extraction_share,0.25,fraction,hypothetical independently established share
+conversion_yield,5,tonnes/ha-equivalent/year,hypothetical
+conversion_direct_mitigation,100,tonnes/year,hypothetical delivered additional output
+conversion_system_response,0.2,fraction,hypothetical supported response assumed
+extraction_mitigation_fraction,0.8,fraction,hypothetical independently established fraction

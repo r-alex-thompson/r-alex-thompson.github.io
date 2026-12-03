@@ -1,0 +1,4 @@
+"pathway","leakage_tCO2e","balance_before_other_deductions_tCO2e","boundary"
+"VM0048/VMD0055 conditional",3750,6250,"Includes30 mitigation emissions within leakage"
+"Equitable Earth M002 conditional",1000,8970,"Implementation30 deducted separately"
+"Isometric ADD consultation draft conditional",3500,6470,"Implementation30 deducted separately; no joint uncertainty simulation"
