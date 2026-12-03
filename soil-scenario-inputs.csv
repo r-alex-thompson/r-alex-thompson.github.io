@@ -1,0 +1,24 @@
+parameter,value,unit,evidence_status
+area,100,ha,hypothetical
+baseline_yield,5,tonnes/ha/year,hypothetical
+project_yield,4.5,tonnes/ha/year,hypothetical
+regional_baseline_yield,5,tonnes/ha/year,hypothetical
+regional_project_yield,5,tonnes/ha/year,hypothetical
+mitigation_production,0,tonnes/year,hypothetical no mitigation claimed
+vm_supply,0.75,fraction,VMD0054 leakage-only agricultural default
+vm_new_land,0.4,fraction,VMD0054 leakage-only agricultural default
+replacement_yield,5,tonnes/ha/year,hypothetical
+vm_biomass_loss,50,tC/ha,hypothetical
+vm_reference_soc,40,tC/ha,hypothetical
+vm_soil_factor,0.8,fraction,hypothetical combined stock-change factor
+mitigation_emissions,0,tCO2e cumulative,hypothetical no mitigation
+prior_leakage,0,tCO2e,hypothetical initial assessment
+verification_years,5,years,hypothetical
+iso_supply,0.5,fraction,hypothetical not protocol default
+iso_new_land,0.2,fraction,hypothetical not protocol default
+iso_carbon_factor,100,tCO2e/ha,hypothetical
+car_benefit,1000,tCO2e,hypothetical uncertainty-adjusted benefit
+GS_biomass_loss,20,tCO2e/ha,hypothetical period impact
+GS_soc_loss,8,tCO2e/ha,hypothetical period impact
+GS_fertilizer,1.5,tCO2e/ha,hypothetical period emissions
+GS_energy,0.5,tCO2e/ha,hypothetical period emissions
